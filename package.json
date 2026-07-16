@@ -1,11 +1,11 @@
 {
-  "name": "noteagent-mcp",
+  "name": "apple-noteagent-mcp",
   "version": "0.1.0",
   "description": "MCP server connecting AI coding agents with Apple Notes as a developer's secondary brain",
   "type": "module",
   "main": "dist/index.js",
   "bin": {
-    "noteagent-mcp": "dist/index.js"
+    "apple-noteagent-mcp": "dist/index.js"
   },
   "scripts": {
     "build": "node esbuild.config.js",
@@ -40,7 +40,7 @@
   ],
   "repository": {
     "type": "git",
-    "url": "https://github.com/jayprajapati/noteagent-mcp"
+    "url": "https://github.com/jayprajapati/apple-noteagent-mcp"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.29.0",

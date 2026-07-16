@@ -10,11 +10,11 @@ NoteAgent is an MCP (Model Context Protocol) server that connects AI coding agen
 
 ```bash
 # Run directly (no install needed)
-npx noteagent-mcp
+npx apple-noteagent-mcp
 
 # Or install globally
-npm install -g noteagent-mcp
-noteagent-mcp
+npm install -g apple-noteagent-mcp
+apple-noteagent-mcp
 ```
 
 ## Why NoteAgent?
@@ -23,7 +23,7 @@ Existing Apple Notes MCP servers are generic note managers. NoteAgent is built f
 
 - **Developer workflows** — Pre-built templates for standups, debug sessions, commit logs
 - **Code snippet capture** — Save language-aware snippets with file path context
-- **Zero config** — `npx noteagent-mcp` just works on macOS
+- **Zero config** — `npx apple-noteagent-mcp` just works on macOS
 - **Health checks** — `doctor` tool verifies Notes.app permissions and connectivity
 - **Error recovery** — Automatic retries with exponential backoff and clear error messages
 
@@ -38,14 +38,14 @@ Existing Apple Notes MCP servers are generic note managers. NoteAgent is built f
 ### npm (recommended)
 
 ```bash
-npx noteagent-mcp
+npx apple-noteagent-mcp
 ```
 
 ### Local development
 
 ```bash
-git clone https://github.com/jayprajapati/noteagent-mcp.git
-cd noteagent-mcp
+git clone https://github.com/jayprajapati/apple-noteagent-mcp.git
+cd apple-noteagent-mcp
 npm install
 npm run build
 node dist/index.js
@@ -62,7 +62,7 @@ Add to `~/.claude/settings.json`:
   "mcpServers": {
     "noteagent": {
       "command": "npx",
-      "args": ["noteagent-mcp"]
+      "args": ["apple-noteagent-mcp"]
     }
   }
 }
@@ -77,7 +77,7 @@ Add to `.cursor/mcp.json` in your project:
   "mcpServers": {
     "noteagent": {
       "command": "npx",
-      "args": ["noteagent-mcp"]
+      "args": ["apple-noteagent-mcp"]
     }
   }
 }
@@ -92,7 +92,7 @@ Add to your MCP configuration file:
   "mcpServers": {
     "noteagent": {
       "command": "npx",
-      "args": ["noteagent-mcp"]
+      "args": ["apple-noteagent-mcp"]
     }
   }
 }
