@@ -1,5 +1,8 @@
 # NoteAgent
 
+[![npm version](https://img.shields.io/npm/v/apple-noteagent-mcp.svg)](https://www.npmjs.com/package/apple-noteagent-mcp)
+[![license](https://img.shields.io/npm/l/apple-noteagent-mcp.svg)](https://github.com/jayprajapati/apple-noteagent-mcp/blob/main/LICENSE)
+
 **Your AI coding agent's secondary brain.**
 
 NoteAgent is an MCP (Model Context Protocol) server that connects AI coding agents — Claude Code, Cursor, OpenCode — with Apple Notes. Use it to capture debug sessions, log commit context, save code snippets, and manage notes without leaving your terminal.
