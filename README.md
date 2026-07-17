@@ -1,7 +1,7 @@
 # NoteAgent
 
-[![npm version](https://img.shields.io/npm/v/apple-noteagent-mcp.svg)](https://www.npmjs.com/package/apple-noteagent-mcp)
-[![license](https://img.shields.io/npm/l/apple-noteagent-mcp.svg)](https://github.com/jayprajapati/apple-noteagent-mcp/blob/main/LICENSE)
+[![npm version](https://img.shields.io/npm/v/apple-notes-agent-mcp.svg)](https://www.npmjs.com/package/apple-notes-agent-mcp)
+[![license](https://img.shields.io/npm/l/apple-notes-agent-mcp.svg)](https://github.com/jayprajapati/apple-notes-agent-mcp/blob/main/LICENSE)
 
 **Your AI coding agent's secondary brain.**
 
@@ -13,11 +13,11 @@ NoteAgent is an MCP (Model Context Protocol) server that connects AI coding agen
 
 ```bash
 # Run directly (no install needed)
-npx apple-noteagent-mcp
+npx apple-notes-agent-mcp
 
 # Or install globally
-npm install -g apple-noteagent-mcp
-apple-noteagent-mcp
+npm install -g apple-notes-agent-mcp
+apple-notes-agent-mcp
 ```
 
 ## Why NoteAgent?
@@ -26,7 +26,7 @@ Existing Apple Notes MCP servers are generic note managers. NoteAgent is built f
 
 - **Developer workflows** — Pre-built templates for standups, debug sessions, commit logs
 - **Code snippet capture** — Save language-aware snippets with file path context
-- **Zero config** — `npx apple-noteagent-mcp` just works on macOS
+- **Zero config** — `npx apple-notes-agent-mcp` just works on macOS
 - **Health checks** — `doctor` tool verifies Notes.app permissions and connectivity
 - **Error recovery** — Automatic retries with exponential backoff and clear error messages
 
@@ -41,14 +41,14 @@ Existing Apple Notes MCP servers are generic note managers. NoteAgent is built f
 ### npm (recommended)
 
 ```bash
-npx apple-noteagent-mcp
+npx apple-notes-agent-mcp
 ```
 
 ### Local development
 
 ```bash
-git clone https://github.com/jayprajapati/apple-noteagent-mcp.git
-cd apple-noteagent-mcp
+git clone https://github.com/jayprajapati/apple-notes-agent-mcp.git
+cd apple-notes-agent-mcp
 npm install
 npm run build
 node dist/index.js
@@ -65,7 +65,7 @@ Add to `~/.claude/settings.json`:
   "mcpServers": {
     "noteagent": {
       "command": "npx",
-      "args": ["apple-noteagent-mcp"]
+      "args": ["apple-notes-agent-mcp"]
     }
   }
 }
@@ -80,7 +80,7 @@ Add to `.cursor/mcp.json` in your project:
   "mcpServers": {
     "noteagent": {
       "command": "npx",
-      "args": ["apple-noteagent-mcp"]
+      "args": ["apple-notes-agent-mcp"]
     }
   }
 }
@@ -95,7 +95,7 @@ Add to your MCP configuration file:
   "mcpServers": {
     "noteagent": {
       "command": "npx",
-      "args": ["apple-noteagent-mcp"]
+      "args": ["apple-notes-agent-mcp"]
     }
   }
 }
